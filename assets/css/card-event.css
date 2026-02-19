@@ -1,0 +1,27 @@
+.rca-container .events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.event-card img {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.event-card p {
+    margin-bottom: 0;
+    color: var(--theme-palette-color-1);
+}
+
+.event-card h2:hover {
+    color: var(--theme-palette-color-1);
+}
+
+@media (max-width: 600px) {
+    .rca-container .events-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,80 @@
+.rca-container {
+    max-width: 1290px;
+    margin: 56px auto 80px;
+    width: var(--theme-container-width);
+}
+
+/* Hero section */
+.artist-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.artist-image-wrapper {
+    flex: 1 1 400px;
+}
+
+.artist-featured-img {
+    width: 100%;
+    height: auto;
+    transition: filter 0.5s ease;
+    border-radius: 8px;
+}
+
+.artist-title-box {
+    flex: 1 1 500px;
+}
+
+.artist-name {
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 0.9;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Grid layout */
+.artist-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+}
+
+@media (max-width: 768px) {
+    .artist-grid { grid-template-columns: 1fr; }
+}
+
+/* Events list */
+.event-row {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    text-decoration: none;
+    color: var(--theme-palette-color-4);
+}
+
+.event-date {
+    display: flex;
+    flex-direction: column;
+    min-width: 80px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.event-date .year {
+    font-size: 0.7rem;
+    color: #888;
+}
+
+.event-info {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    font-weight: 600;
+    line-height: 1.2em;
+}

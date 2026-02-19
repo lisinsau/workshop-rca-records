@@ -1,0 +1,200 @@
+/*!
+Theme Name: Blocksy Child
+Theme URI: https://creativethemes.com/blocksy/
+Author: Lilian Sinsau
+Author URI: https://creativethemes.com
+Description: Blocksy is a fast, modern WordPress theme with advanced WooCommerce support and full compatibility with the block editor.
+Version: 2.1.28
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Copyright: (c) 2019 CreativeThemes.
+Requires at least: 6.5
+Requires PHP: 7.0
+Tested up to: 6.9
+Template: blocksy
+Text Domain: blocksy
+Blocksy Minimum Companion Version: 2.0.74-beta1
+Tags: accessibility-ready, blog, block-patterns, e-commerce, wide-blocks, block-styles, grid-layout, one-column, two-columns, three-columns, four-columns, right-sidebar, left-sidebar, translation-ready, custom-colors, custom-logo, custom-menu, featured-images, footer-widgets, full-width-template, theme-options, threaded-comments
+*/
+
+:root {
+    --theme-palette-color-1: #2872fa;
+    --theme-palette-color-2: #1559ed;
+    --theme-palette-color-3: #3A4F66;
+    --theme-palette-color-4: #192a3d;
+    --theme-palette-color-5: #e1e8ed;
+    --theme-palette-color-6: #f2f5f7;
+    --theme-palette-color-7: #FAFBFC;
+    --theme-palette-color-8: #ffffff;
+    --theme-text-color: var(--theme-palette-color-3);
+    --theme-link-initial-color: var(--theme-palette-color-1) !important;
+    --theme-link-hover-color: var(--theme-palette-color-2);
+    --theme-selection-text-color: #ffffff;
+    --theme-selection-background-color: var(--theme-palette-color-1);
+    --theme-border-color: var(--theme-palette-color-5);
+    --theme-headings-color: var(--theme-palette-color-4);
+    --theme-content-spacing: 1.5em;
+    --theme-button-min-height: 40px;
+    --theme-button-shadow: none;
+    --theme-button-transform: none;
+    --theme-button-text-initial-color: #ffffff !important;
+    --theme-button-text-hover-color: #ffffff;
+    --theme-button-background-initial-color: var(--theme-palette-color-1);
+    --theme-button-background-hover-color: var(--theme-palette-color-2);
+    --theme-button-border: none;
+    --theme-button-padding: 5px 20px;
+    --theme-normal-container-max-width: 1290px;
+    --theme-content-vertical-spacing: 60px;
+    --theme-container-edge-spacing: 90vw;
+    --theme-narrow-container-max-width: 750px;
+    --theme-wide-offset: 130px;
+    --theme-frame-size: 10px;
+    --theme-frame-color: var(--theme-palette-color-1);
+
+    /*Events calendar*/
+    --tec-color-text-event-date: var(--theme-palette-color-1) !important;
+    --tec-color-text-secondary-event-date: var(--theme-palette-color-1) !important;
+    --tec-color-link-primary: var(--theme-palette-color-1) !important;
+    --tec-color-link-accent: var(--theme-palette-color-1) !important;
+    --tec-color-link-accent-hover: rgba(40, 114, 250, 0.8) !important;
+    --tec-color-accent-primary: var(--theme-palette-color-1) !important;
+    --tec-color-accent-primary-hover: rgba(40, 114, 250, 0.8) !important;
+    --tec-color-accent-primary-active: rgba(40, 114, 250, 0.9) !important;
+    --tec-color-background-secondary-datepicker: rgba(40, 114, 250, 0.5) !important;
+    --tec-color-accent-primary-background-datepicker: var(--theme-palette-color-1) !important;
+    --tec-color-button-primary: var(--theme-palette-color-1) !important;
+    --tec-color-button-primary-hover: rgba(40, 114, 250, 0.8) !important;
+    --tec-color-button-primary-active: rgba(40, 114, 250, 0.9) !important;
+    --tec-color-day-marker-current-month: var(--theme-palette-color-1) !important;
+    --tec-color-day-marker-current-month-hover: rgba(40, 114, 250, 0.8) !important;
+    --tec-color-day-marker-current-month-active: rgba(40, 114, 250, 0.9) !important;
+}
+
+body {
+    background-color: #f2f2f1;
+}
+
+.header-user-links {
+    background-color: var(--theme-palette-color-8);
+}
+
+.header-container {
+    max-width: 1290px;
+    width: var(--theme-container-width);
+    margin: 10px auto 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+    gap: 16px;
+}
+
+.header-container a {
+    text-transform: uppercase;
+    color: var(--theme-palette-color-1);
+    font-weight: 700;
+    font-size: 12px;
+}
+
+[data-header*="type-1"] #offcanvas .ct-panel-inner {
+    background-color: rgba(242, 242, 241, 0.98) !important;
+}
+
+[data-header*="type-1"] #offcanvas .ct-panel-inner svg path {
+    fill: #192a3d;
+}
+
+nav[class*=menu] .ct-menu-link {
+    color: var(--theme-text-color);
+}
+
+/*ACCUEIL*/
+.wp-block-buttons > div{
+    background: #000;
+    border-radius: 8px;
+}
+
+.wp-block-buttons a:hover{
+    transform: translate(-4px, -4px);
+}
+
+.wp-block-buttons a:active{
+    transform: translate(0px, 0px);
+}
+
+.section-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 120px;
+}
+
+.section-hero img {
+    width: 50%;
+}
+
+.section-title {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--theme-content-spacing);
+    margin-bottom: 24px;
+}
+
+.section-title h2 {
+    margin-bottom: 0;
+}
+
+/*EVENTS*/
+.event-artist {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.event-artist img {
+    border-radius: 8px;
+    aspect-ratio: 1/1;
+    height: 56px;
+    width: 56px;
+    object-fit: cover;
+    border: 1px solid lightgrey;
+    flex-shrink: 0;
+}
+
+.event-artist p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.event-artist p a {
+    color: #000;
+    text-decoration: none;
+}
+
+.event-artist p a:hover {
+    color: var(--theme-palette-color-1);
+}
+
+.events-title a:hover {
+    color: var(--theme-palette-color-1);
+}
+
+.link-events-back {
+    margin-bottom: 0;
+}
+
+.link-events-back a {
+    text-decoration: none;
+}
+
+.tribe-events-event-image img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
